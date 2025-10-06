@@ -1,5 +1,3 @@
-# NET-330 Lab 4-1: Complete Network Configuration Guide
-# Small Enterprise Class Lab - Packet Tracer Build
 
 ## NETWORK TOPOLOGY OVERVIEW
 ===============================================
