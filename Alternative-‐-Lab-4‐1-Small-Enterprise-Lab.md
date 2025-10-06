@@ -18,19 +18,19 @@ End Devices: 6 PCs minimum (1 Clinic + 1 Admin per site)
 ===============================================
 West Hospital Connections:
   - West-MLS Gi0/1 -> North-West-Wing-SW Gi0/1
-  - West-MLS Gi0/2 -> South-West-Wing-SW Gi0/1
+  - West-MLS Gi0/2 -> South-West-Wing-SW Gi0/2
   - North-West-Wing-SW Fa0/1 -> West-Clinic PC
   - South-West-Wing-SW Fa0/1 -> West-Admin PC
 
 Central Hospital Connections:
   - Central-MLS Gi0/1 -> North-Central-Wing-SW Gi0/1
-  - Central-MLS Gi0/2 -> South-Central-Wing-SW Gi0/1
+  - Central-MLS Gi0/2 -> South-Central-Wing-SW Gi0/2
   - North-Central-Wing-SW Fa0/1 -> Central-Clinic PC
   - South-Central-Wing-SW Fa0/1 -> Central-Admin PC
 
 East Hospital Connections:
   - East-MLS Gi0/1 -> North-East-Wing-SW Gi0/1
-  - East-MLS Gi0/2 -> South-East-Wing-SW Gi0/1
+  - East-MLS Gi0/2 -> South-East-Wing-SW Gi0/2
   - North-East-Wing-SW Fa0/1 -> East-Clinic PC
   - South-East-Wing-SW Fa0/1 -> East-Admin PC
 
@@ -197,7 +197,7 @@ vlan 110
  name West-Admin
  exit
 
-interface GigabitEthernet 0/1
+interface GigabitEthernet 0/2
  switchport mode trunk
  no shutdown
  exit
@@ -261,7 +261,7 @@ interface GigabitEthernet 0/1
  no shutdown
  exit
 
-interface FastEthernet 0/1
+interface FastEthernet 0/2
  switchport mode access
  switchport access vlan 210
  no shutdown
@@ -314,7 +314,7 @@ vlan 310
  name East-Admin
  exit
 
-interface GigabitEthernet 0/1
+interface GigabitEthernet 0/2
  switchport mode trunk
  no shutdown
  exit
