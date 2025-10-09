@@ -2,7 +2,9 @@
 
 ### 1. WEST-MLS CONFIGURATION
 ===============================================
+
 enable
+
 configure terminal
 
 hostname West-MLS
@@ -42,7 +44,9 @@ copy running-config startup-config
 
 ### 2. CENTRAL-MLS CONFIGURATION
 ===============================================
+
 enable
+
 configure terminal
 
 hostname Central-MLS
@@ -79,7 +83,9 @@ copy running-config startup-config
 
 ### 3. EAST-MLS CONFIGURATION
 ===============================================
+
 enable
+
 configure terminal
 
 hostname East-MLS
@@ -116,7 +122,9 @@ copy running-config startup-config
 
 ### 4. NORTH-WEST-WING-SW CONFIGURATION
 ===============================================
+
 enable
+
 configure terminal
 
 hostname North-West-Wing-SW
@@ -147,7 +155,9 @@ copy running-config startup-config
 
 ### 5. SOUTH-WEST-WING-SW CONFIGURATION
 ===============================================
+
 enable
+
 configure terminal
 
 hostname South-West-Wing-SW
@@ -177,7 +187,9 @@ copy running-config startup-config
 
 ### 6. NORTH-CENTRAL-WING-SW CONFIGURATION
 ===============================================
+
 enable
+
 configure terminal
 
 hostname North-Central-Wing-SW
@@ -206,7 +218,9 @@ copy running-config startup-config
 
 ### 7. SOUTH-CENTRAL-WING-SW CONFIGURATION
 ===============================================
+
 enable
+
 configure terminal
 
 hostname South-Central-Wing-SW
@@ -235,7 +249,9 @@ copy running-config startup-config
 
 ### 8. NORTH-EAST-WING-SW CONFIGURATION
 ===============================================
+
 enable
+
 configure terminal
 
 hostname North-East-Wing-SW
@@ -264,7 +280,9 @@ copy running-config startup-config
 
 ### 9. SOUTH-EAST-WING-SW CONFIGURATION
 ===============================================
+
 enable
+
 configure terminal
 
 hostname South-East-Wing-SW
