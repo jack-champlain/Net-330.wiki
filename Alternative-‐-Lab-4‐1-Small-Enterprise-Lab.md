@@ -1,40 +1,4 @@
 
-## NETWORK TOPOLOGY OVERVIEW
-===============================================
-Distribution Layer: 3 MLS Switches (West-MLS, Central-MLS, East-MLS)
-Edge Layer: 6 Access Switches (2 per hospital site)
-End Devices: 6 PCs minimum (1 Clinic + 1 Admin per site)
-
-## DEVICES NEEDED IN PACKET TRACER
-===============================================
-- 3x Multilayer Switches (3560-24PS for Distribution)
-- 6x Access Switches (2960-24TT for Edge)
-- 6x PCs (or more)
-- Copper Straight-Through cables for connections
-
-## PHYSICAL CONNECTIONS
-===============================================
-West Hospital Connections:
-  - West-MLS Gi0/1 -> North-West-Wing-SW Gi0/1
-  - West-MLS Gi0/2 -> South-West-Wing-SW Gi0/2
-  - North-West-Wing-SW Fa0/1 -> West-Clinic PC
-  - South-West-Wing-SW Fa0/1 -> West-Admin PC
-
-Central Hospital Connections:
-  - Central-MLS Gi0/1 -> North-Central-Wing-SW Gi0/1
-  - Central-MLS Gi0/2 -> South-Central-Wing-SW Gi0/2
-  - North-Central-Wing-SW Fa0/1 -> Central-Clinic PC
-  - South-Central-Wing-SW Fa0/1 -> Central-Admin PC
-
-East Hospital Connections:
-  - East-MLS Gi0/1 -> North-East-Wing-SW Gi0/1
-  - East-MLS Gi0/2 -> South-East-Wing-SW Gi0/2
-  - North-East-Wing-SW Fa0/1 -> East-Clinic PC
-  - South-East-Wing-SW Fa0/1 -> East-Admin PC
-
-===============================================
-## CONFIGURATION COMMANDS
-===============================================
 
 ### 1. WEST-MLS CONFIGURATION
 ===============================================
